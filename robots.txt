@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://ktecstore.pages.dev/sitemap.xml
